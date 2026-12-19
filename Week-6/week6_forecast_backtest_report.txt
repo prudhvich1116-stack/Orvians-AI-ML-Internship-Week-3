@@ -1,0 +1,47 @@
+
+INVOICEIQ - WEEK 6 FORECAST BACK-TESTING REPORT
+
+Historical Reference Date: 2023-06-30
+
+Historical Invoices: 2136001
+Unpaid Invoices: 24972
+
+FORECAST RESULTS
+
+ Forecast_Days  Predicted_Collection  Actual_Collection  Forecast_Error  Absolute_Error  Percentage_Error  Eligible_Invoices  Actual_Paid_Invoices
+            30          550722930.60       739708852.79   -1.889859e+08    188985922.19             25.55              19232                 21986
+            60          714916501.78       841078237.39   -1.261617e+08    126161735.61             15.00              24972                 24972
+            90          714916501.78       841078237.39   -1.261617e+08    126161735.61             15.00              24972                 24972
+
+EVALUATION METRICS
+
+MAE: 147,103,131.14
+RMSE: 150,054,707.63
+MAPE: 18.52% if defined
+
+FORMULAS
+
+Forecast Error = Predicted Collection - Actual Collection
+
+MAE = Mean Absolute Error
+
+RMSE = Root Mean Squared Error
+
+MAPE = Mean Absolute Percentage Error
+
+ASSUMPTIONS
+
+1. Historical reference date is 30 June 2023.
+2. Only invoices available by the reference date are considered.
+3. Cancelled invoices are excluded.
+4. Overdue invoices are assigned a 15-day expected delay.
+5. Payment probabilities are 65% for overdue invoices
+   and 85% for invoices not yet overdue.
+6. Actual collections are determined using payment dates.
+
+LIMITATIONS
+
+The probabilities and expected delays are heuristic assumptions,
+not calibrated model predictions. Results should be interpreted
+as exploratory back-testing.
+

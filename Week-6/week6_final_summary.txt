@@ -1,0 +1,28 @@
+INVOICEIQ - WEEK 6 FINAL BUSINESS REPORT
+
+Total_Customers: 59999
+High_Risk_Customers: 28
+Medium_Risk_Customers: 49372
+Low_Risk_Customers: 10599
+Total_Outstanding_Amount: 22985355001.75
+Expected_30_Day_Collections: 14953308863.18
+Best_Case_30_Day: 22943460429.14
+Worst_Case_30_Day: 9177384171.66
+Expected_60_Day_Collections: 14988919249.9
+Best_Case_60_Day: 22985355001.75
+Worst_Case_60_Day: 9194142000.7
+Expected_90_Day_Collections: 14988919249.9
+Best_Case_90_Day: 22985355001.75
+Worst_Case_90_Day: 9194142000.7
+
+FORECAST ASSUMPTIONS
+Overdue collection probability: 65%
+Pending collection probability: 85%
+Best case: 100% of eligible invoice amount
+Worst case: 40% of eligible invoice amount
+
+LIMITATIONS
+Forecast probabilities are heuristic assumptions.
+Customer risk scores are not validated late-payment probabilities.
+
+WEEK 6 BUSINESS DASHBOARD COMPLETED.

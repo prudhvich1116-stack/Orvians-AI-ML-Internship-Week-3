@@ -1,0 +1,2 @@
+Total_Customers,High_Risk_Customers,Medium_Risk_Customers,Low_Risk_Customers,Total_Outstanding_Amount,Expected_30_Day_Collections,Best_Case_30_Day,Worst_Case_30_Day,Expected_60_Day_Collections,Best_Case_60_Day,Worst_Case_60_Day,Expected_90_Day_Collections,Best_Case_90_Day,Worst_Case_90_Day
+59999,28,49372,10599,22985355001.75,14953308863.18,22943460429.14,9177384171.66,14988919249.9,22985355001.75,9194142000.7,14988919249.9,22985355001.75,9194142000.7
